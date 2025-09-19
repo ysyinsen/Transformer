@@ -1,0 +1,5 @@
+tensor          张量
+gradient        梯度
+feed-forward    前馈
+batch           批次
+dimension       维度
